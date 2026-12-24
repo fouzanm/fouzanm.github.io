@@ -106,7 +106,7 @@
     <div class="badge reveal"><span class="pulse"></span> Available for new opportunities</div>
     <h1 class="reveal">Hi, I'm <span class="grad">Fouzan M</span></h1>
     <p class="role reveal">I build <span id="typed" class="typed"></span><span class="caret"></span></p>
-    <p class="lead reveal"><span class="full">Python backend engineer with 3+ years building enterprise systems on PostgreSQL: REST APIs, third-party integrations (Xero, Paytrail, OpenAI, tax systems) and React/OWL frontends. I work directly with clients, including on-site in Bahrain, to turn business requirements into software, then deploy and support it in production.</span><span class="short">Python backend engineer with 3+ years building enterprise systems, REST APIs and integrations. I work directly with clients, from requirements to production.</span></p>
+    <p class="lead reveal"><span class="full">Python backend engineer with 3+ years building enterprise systems on PostgreSQL: REST APIs, third-party integrations (Xero, Paytrail, tax systems, LLMs) and React/OWL frontends. I work directly with clients, including on-site in Bahrain, to turn business requirements into software, then deploy and support it in production.</span><span class="short">Python backend engineer with 3+ years building enterprise systems, REST APIs and integrations. I work directly with clients, from requirements to production.</span></p>
     <div class="cta reveal">
       <a href="#projects" class="btn btn-primary">View my work</a>
       <a href="mailto:fouzan.melethil@gmail.com" class="btn btn-ghost">Email me</a>
@@ -137,7 +137,7 @@
       <div class="about-left">
       <div class="about-text reveal">
         <p>I'm a software engineer based in Calicut, Kerala. Most of my work is Python and PostgreSQL on large enterprise codebases, mainly Odoo (v13 to v19): data models, business workflows, REST APIs, integrations and the frontend on top, deployed to Linux servers on AWS, DigitalOcean and Hostinger.</p>
-        <p>I'm comfortable working directly with clients: understanding the process (including on-site in Bahrain), building and deploying the solution, training users and fixing what breaks in production. I've connected Xero, Paytrail, OpenAI, tax platforms and ZKTeco attendance devices, and automated repetitive work with n8n and webhooks.</p>
+        <p>I'm comfortable working directly with clients: understanding the process (including on-site in Bahrain), building and deploying the solution, training users and fixing what breaks in production. I've connected Xero, Paytrail, tax platforms and ZKTeco attendance devices, used an LLM to turn PDF orders into sale orders, and automated repetitive work with n8n and webhooks.</p>
         <p>I also enjoy algorithms, and won the 2024 Clash of Codes Championship at Cybrosys (1st among 300+ employees). I mentor too: 50+ trainees have learned Python and OWL with me.</p>
       </div>
         <a class="stat lc spot reveal" href="https://leetcode.com/u/fouzanm/" target="_blank" rel="noopener">
@@ -177,7 +177,7 @@
       </article>
       <article class="card spot reveal">
         <h3>Integrations &amp; Automation</h3>
-        <div class="tags"><span>Xero API</span><span>OAuth 2.0</span><span>Paytrail</span><span>OpenAI API</span><span>Webhooks</span><span>n8n</span></div>
+        <div class="tags"><span>Xero API</span><span>OAuth 2.0</span><span>Paytrail</span><span>LLM integration</span><span>Webhooks</span><span>n8n</span></div>
       </article>
       <article class="card spot reveal wide">
         <h3>Infrastructure &amp; Tools</h3>
@@ -227,7 +227,7 @@
           </div>
           <ul>
             <li>Developed scalable enterprise applications using Python, PostgreSQL, JavaScript and REST APIs, working with 10+ international clients across POS, Website, CRM, Sales, Inventory and Accounting.</li>
-            <li>Built integrations with Xero, Paytrail, OpenAI and tax systems (including ZRA), and handled installation, deployment and training for client projects.</li>
+            <li>Built integrations with Xero, Paytrail, LLM services and tax systems (including ZRA), and handled installation, deployment and training for client projects.</li>
             <li>Developed React applications integrated with Odoo backend services via REST APIs.</li>
             <li>Built a React frontend for a Real Estate ERP with an event-driven mortgage affordability workflow (Odoo Online, webhooks, n8n, spreadsheet calculation engine).</li>
             <li>Designed PostgreSQL models, optimized queries and implemented business workflows.</li>
@@ -246,12 +246,6 @@
     <h2 class="reveal">Integrations &amp; <span class="grad">Automation</span></h2>
     <div class="projects first">
       <article class="project spot reveal">
-        <div class="p-icon">✦</div>
-        <h3>AI-powered Invoice &amp; Document Processing</h3>
-        <p>An OpenAI-powered workflow that extracts invoice and sales order data from documents and automatically creates ERP records, removing manual data entry.</p>
-        <div class="tags"><span>OpenAI</span><span>Python</span><span>Odoo</span></div>
-      </article>
-      <article class="project spot reveal">
         <div class="p-icon">⇄</div>
         <h3>Real-Time Xero Accounting Integration</h3>
         <p>A webhook-based integration between Odoo and Xero that keeps accounting data synchronized automatically and in real time.</p>
@@ -263,7 +257,7 @@
         <p>React frontend features plus event-driven affordability calculations using Odoo Online, REST APIs, webhooks, n8n and a Google Sheet–based calculation engine.</p>
         <div class="tags"><span>React</span><span>n8n</span><span>Odoo Online</span></div>
       </article>
-      <article class="project spot reveal">
+      <article class="project spot reveal wide">
         <div class="p-icon">✉</div>
         <h3>Automated Daily Work Reports</h3>
         <p>An n8n workflow that pulls Odoo timesheet data through the API, builds the daily work report and emails it to team leads automatically.</p>
@@ -316,19 +310,19 @@
         <div class="case-side">
           <span class="case-num">03</span>
           <span class="sector">Sales automation · Odoo 18</span>
-          <h3>Sale Orders from PDF Documents</h3>
-          <div class="tags"><span>Odoo 18</span><span>Python</span><span>pdfplumber</span><span>Wizards</span><span>Configurable mapping</span></div>
+          <h3>LLM-Based Sale Order Digitization</h3>
+          <div class="tags"><span>Odoo 18</span><span>Python</span><span>LLM</span><span>Prompt design</span><span>Structured JSON</span><span>pdfplumber</span></div>
         </div>
         <div class="case-main">
-          <div class="blk"><p class="built-h">The need</p><p class="need">A client that received customer orders as PDF files wanted sale orders created from them without re-typing every line.</p></div>
+          <div class="blk"><p class="built-h">The need</p><p class="need">A client received customer orders as PDF files and wanted sale orders created from them without re-typing every line.</p></div>
           <div class="blk"><p class="built-h">What I built</p>
           <ul>
-            <li>Create sale orders directly from PDF attachments on project tasks, reading the PDF text with pdfplumber.</li>
-            <li>A configurable keyword-to-field mapping, so each customer's PDF layout can be matched to sale order fields and order lines without writing code.</li>
-            <li>Options to create missing customers and products automatically, with default customer, default product and date-format settings.</li>
-            <li>A guided wizard, a digitization menu and a smart button on each task that lists the sale orders created from it, plus a Dutch translation.</li>
+            <li>pdfplumber reads the text from a PDF attached to a project task, and an LLM, called through Odoo's AI service, extracts the order details and returns them as structured JSON.</li>
+            <li>A configurable keyword-to-field mapping goes into the prompt, so a new PDF layout needs a settings change, not new code.</li>
+            <li>Python matches customers, products, units and payment terms, then creates the sale order. Missing customers and products can be created automatically or replaced with defaults, and the date format is configurable.</li>
+            <li>Success or error is posted on the task, and a smart button lists the sale orders created from it. Includes a Dutch translation.</li>
           </ul></div>
-          <div class="blk"><p class="built-h">Outcome</p><p class="outcome">Orders that arrive as PDFs turn into sale orders from the project task, and new PDF layouts are handled through configuration instead of new code.</p></div>
+          <div class="blk"><p class="built-h">Outcome</p><p class="outcome">PDF orders become sale orders from the project task without re-typing, and new layouts are handled in settings instead of code.</p></div>
         </div>
       </article>
       <article class="case spot reveal">
