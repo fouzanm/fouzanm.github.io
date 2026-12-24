@@ -136,7 +136,7 @@
     <div class="about-grid">
       <div class="about-left">
       <div class="about-text reveal">
-        <p>I'm a software engineer based in Calicut, Kerala. Most of my work is Python and PostgreSQL on large enterprise codebases, mainly Odoo (v13 to v19): data models, business workflows, REST APIs, integrations and the frontend on top, deployed to Linux servers on AWS, DigitalOcean and Hostinger.</p>
+        <p>I'm a software engineer based in Calicut, Kerala. Most of my work is Python and PostgreSQL on large enterprise codebases, mainly Odoo (v13 to v20): data models, business workflows, REST APIs, integrations and the frontend on top, deployed to Linux servers on AWS, DigitalOcean and Hostinger.</p>
         <p>I'm comfortable working directly with clients: understanding the process (including on-site in Bahrain), building and deploying the solution, training users and fixing what breaks in production. I've connected Xero, Paytrail, tax platforms and ZKTeco attendance devices, used an LLM to turn PDF orders into sale orders, and automated repetitive work with n8n and webhooks.</p>
         <p>I also enjoy algorithms, and won the 2024 Clash of Codes Championship at Cybrosys (1st among 300+ employees). I mentor too: 50+ trainees have learned Python and OWL with me.</p>
       </div>
@@ -184,7 +184,7 @@
         <div class="tags"><span>Ubuntu Linux</span><span>Docker</span><span>AWS EC2</span><span>DigitalOcean</span><span>Hostinger</span><span>Git</span></div>
       </article>
       <article class="card spot reveal wide">
-        <h3>Enterprise platform · Odoo v13–v19</h3>
+        <h3>Enterprise platform · Odoo v13–v20</h3>
         <div class="tags"><span>Custom modules</span><span>XML views</span><span>Odoo.sh</span><span>Odoo Online</span></div>
       </article>
       <article class="card spot reveal">
@@ -257,16 +257,22 @@
         <p>React frontend features plus event-driven affordability calculations using Odoo Online, REST APIs, webhooks, n8n and a Google Sheet–based calculation engine.</p>
         <div class="tags"><span>React</span><span>n8n</span><span>Odoo Online</span></div>
       </article>
-      <article class="project spot reveal wide">
+      <article class="project spot reveal">
         <div class="p-icon">✉</div>
         <h3>Automated Daily Work Reports</h3>
         <p>An n8n workflow that pulls Odoo timesheet data through the API, builds the daily work report and emails it to team leads automatically.</p>
         <div class="tags"><span>n8n</span><span>Odoo API</span><span>Automation</span></div>
       </article>
+      <article class="project spot reveal">
+        <div class="p-icon">☁</div>
+        <h3>Automatic Odoo Backups to Google Drive</h3>
+        <p>An Odoo 20 module that backs up the database and files to Google Drive every day, retries failed uploads, clears out old backups and can email an alert when a backup fails.</p>
+        <div class="tags"><span>Odoo 20</span><span>Google Drive API</span><span>OAuth 2.0</span><span>Python</span></div>
+      </article>
     </div>
 
     <h3 class="sub reveal">Client Projects &amp; <span class="grad">What I Built</span></h3>
-    <p class="lead reveal">I have handled 25+ client projects across Odoo 13 to 19. Here is a selection; client names are kept confidential.</p>
+    <p class="lead reveal">I have handled 25+ client projects across Odoo 13 to 20. Here is a selection; client names are kept confidential.</p>
     <div class="cases">
       <article class="case spot reveal">
         <div class="case-side">
@@ -380,6 +386,25 @@
             <li>Multi-level approval for payments and HR policies, plus Saudi payroll extensions and bilingual printouts.</li>
           </ul></div>
           <div class="blk"><p class="built-h">Outcome</p><p class="outcome">Project costs are tracked from estimate to expense, and staff handle their own attendance and leave through the portal.</p></div>
+        </div>
+      </article>
+      <article class="case spot reveal">
+        <div class="case-side">
+          <span class="case-num">07</span>
+          <span class="sector">Jewellery · Odoo 20</span>
+          <h3>Jewellery Manufacturing &amp; Sales ERP</h3>
+          <div class="tags"><span>Odoo 20</span><span>Python</span><span>Inventory</span><span>Serial tracking</span><span>GST invoicing</span></div>
+        </div>
+        <div class="case-main">
+          <div class="blk"><p class="built-h">The need</p><p class="need">A jewellery business needed to track gold sent to the factory, price each piece by weight and purity, and carry those details through to a GST invoice.</p></div>
+          <div class="blk"><p class="built-h">What I built</p>
+          <ul>
+            <li>A factory issue flow that moves gold from stock to production and receives the finished pieces back through a linked purchase order.</li>
+            <li>Pricing worked out from purity, net weight after diamonds and colour stones, the gold and diamond rates on the order, and a making charge with a minimum weight.</li>
+            <li>A serial number for each piece, with its weights and making charge carried from purchase to stock, sale and invoice.</li>
+            <li>A GST tax invoice that shows the e-invoice IRN and QR code once registered, plus matching order, bill and delivery documents and an Excel export.</li>
+          </ul></div>
+          <div class="blk"><p class="built-h">Outcome</p><p class="outcome">Weights are entered once per piece, and prices, stock and invoices follow from them, backed by automated tests.</p></div>
         </div>
       </article>
     </div>
